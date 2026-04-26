@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+     font-family: "Poppins", sans-serif;
+}
+
+
+body{
+    position: relative;
+    background-color: black;
+    min-height: 100vh;
+}
+
+/* Login Form Styles */
+
+.Login{
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.Login p{
+    font-size: 3rem;
+    font-weight: bolder;
+    font-family: "Castoro Titling", serif;
+}
+
+.img-container{
+   position: relative;
+   width: 300px;
+   height: 300px;
+}
+
+.img-container::after{
+  content: "";
+  position: absolute;
+  height: 80%;
+  inset: 0;
+  background: radial-gradient(at top 130px right 50%, red 50px, black 60px);
+  opacity: 0;
+  animation: redEyes 6s ease-in 0s infinite ;
+}
+
+.img-container img{
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.form-group{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0px 20px;
+}
+
+.enter-button button{
+    all: unset;
+    border: 1px solid white;
+    padding: 12px 36px;
+    transition: all 0.5s;
+}
+
+.enter-button button:hover{
+    background-color: white;
+    color: black;
+}
+
+
+@keyframes redEyes {
+  0%{
+    opacity: 0;
+  }
+  60%{
+    opacity: 1;
+  }
+  90%{
+    opacity: 1;
+  }
+  100%{
+    opacity: 0;
+  }
+}
+
+/* Login Form Styles End */
+
+
+
+
+
+/* music button styles */
+
+.music-button{
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+}
+
+#audio-player
+{
+    all: unset;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.pause,.play{
+    display: flex;
+}
+
+/* music button styles end */

@@ -1,12 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hacker Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="index.js" defer></script>
 </head>
+
 <body>
+    <div class="music-button">
+        <audio loop>
+            <source src="music/l_theme_death_note.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <button aria-label="Play Music" data-on="false" id="audio-player">
+            <div class="pause">
+                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 -960 960 960" width="32px" fill="#000000"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg>
+            </div>
+            <div style="display: none;" class="play">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M520-200v-560h240v560H520Zm-320 0v-560h240v560H200Zm400-80h80v-400h-80v400Zm-320 0h80v-400h-80v400Zm0-400v400-400Zm320 0v400-400Z"/></svg>
+            </div>
+        </button>
+    </div>
+    
+    <div class="Login">
+        <P>Hack In</P>
+        <div class="img-container">
+            <img src="images/crossing-bones-skull-vector-logo_43623-1281-removebg-preview.png"
+                alt="a skull with red blinking eyes" width="300px">
+            <div class="eyes-color"></div>
+        </div>
+        <form action="#" id="login-form" method="post">
+            <div class="form-group">
+                <label for="name">Enter Your Know Name</label>
+                <input type="text" id="name" required name="name">
+            </div>
+
+            <div class="enter-button">
+                <button type="submit">Enter</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="dashboard">
+
+    </div>
 </body>
+
 </html>
