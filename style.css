@@ -11,6 +11,7 @@ body{
     position: relative;
     background-color: black;
     min-height: 100vh;
+    color: white;
 }
 
 /* Login Form Styles */
@@ -22,7 +23,6 @@ body{
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    color: white;
 }
 
 .Login p{
@@ -128,3 +128,61 @@ form{
 }
 
 /* music button styles end */
+
+
+
+/* Hacker Dashboard Styles */
+
+.dashboard{
+    display: grid;
+    overflow: hidden;
+    width: 100vw;
+    min-height: 100vh;
+    grid-template-columns: min-content 5fr;
+}
+
+.heading img{
+    filter: invert(1);
+}
+
+.menu{
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    border-right: 3px solid white;
+    box-shadow: rgba(255, 255, 255, 0.4) 0px 10px 50px;
+}
+
+.menus{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.heading{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    color: white;
+}
+
+
+.li-item{
+    display: flex;
+    gap: 5px;
+}
+
+.li-item img{
+    width: 25px;
+}
+
+/* Hacker Dashboard Styles End

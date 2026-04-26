@@ -2,6 +2,14 @@
 // login form logic
 
 const form = document.querySelector("#login-form")
+const loginPage = document.querySelector(".Login")
+const dashBoard = document.querySelector(".dashboard")
+
+
+if (localStorage.getItem("name")){
+    changeDisplay(loginPage,dashBoard,"none","grid")
+}
+
 
 form.addEventListener("submit",(e) => {
     e.preventDefault()
@@ -9,9 +17,7 @@ form.addEventListener("submit",(e) => {
     const name = data.get("name")
     if (name != ""){
         localStorage.setItem("name", name);
-        const loginPage = document.querySelector(".Login")
-        const dashBoard = document.querySelector(".dashboard")
-        changeDisplay(loginPage,dashBoard,"none","block")
+        changeDisplay(loginPage,dashBoard,"none","grid")
     }
 })
 
