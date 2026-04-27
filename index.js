@@ -5,9 +5,11 @@ const form = document.querySelector("#login-form")
 const loginPage = document.querySelector(".Login")
 const dashBoard = document.querySelector(".dashboard")
 
+const name = localStorage.getItem("name") 
 
-if (localStorage.getItem("name")){
+if (name){
     changeDisplay(loginPage,dashBoard,"none","grid")
+    displayName(name)
 }
 
 
@@ -18,6 +20,7 @@ form.addEventListener("submit",(e) => {
     if (name != ""){
         localStorage.setItem("name", name);
         changeDisplay(loginPage,dashBoard,"none","grid")
+        displayName(name)
     }
 })
 
@@ -52,7 +55,21 @@ musicButton.addEventListener("click",() => {
 
 
 
-// common methods //
+// dashBoard logic
+
+function displayName(name){
+    const nameContainers = document.querySelectorAll(".name")
+    nameContainers.forEach((e) => {
+        e.innerText = name
+    })
+}
+
+
+// dashBoard logic end
+
+
+
+// common methods 
 
 
 function changeDisplay(e1,e2,e1Display,e2Display){

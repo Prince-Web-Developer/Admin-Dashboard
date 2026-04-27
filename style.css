@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     line-height: 1.5;
-     font-family: "Poppins", sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
 
@@ -136,9 +136,10 @@ form{
 .dashboard{
     display: grid;
     overflow: hidden;
+    background-color: maroon;
     width: 100vw;
     min-height: 100vh;
-    grid-template-columns: min-content 5fr;
+    grid-template-columns: min-content auto;
 }
 
 .heading img{
@@ -150,6 +151,7 @@ form{
     padding: 20px;
     display: flex;
     flex-direction: column;
+    background-color: black;
     gap: 40px;
     border-right: 3px solid white;
     box-shadow: rgba(255, 255, 255, 0.4) 0px 10px 50px;
@@ -159,6 +161,7 @@ form{
     display: flex;
     flex-direction: column;
     gap: 20px;
+    font-size: clamp(1rem,0.8rem + 1vw,2rem);
 }
 
 .heading{
@@ -182,7 +185,134 @@ a{
 }
 
 .li-item img{
-    width: 25px;
+    width: clamp(25px,25px + 0.5vw,40px);
+}
+
+.main{
+    display: grid;
+    grid-template-rows: min-content 1fr;
+}
+
+
+header{
+    background-color: black;
+    padding: 20px 0px;
+    font-size: clamp(1rem,0.7rem + 0.5vw,2rem);
+    
+}
+
+.search-con-prim{
+    padding: 0px 10px 20px 30px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    gap: 10px;
+}
+
+header button{
+    all: unset;
+}
+
+header button:hover{
+    cursor: pointer;
+}
+
+.search label{
+    display: flex;
+}
+
+.search input{
+    border: none;
+    min-width: 200px;
+    width: 40vw;
+    border-radius:10px;
+    background-color: #ddd;
+}
+
+.profile{
+    display: flex;
+    margin-left: auto;
+}
+
+
+
+.profile-info{
+    display: flex;
+}
+
+.profile-info button img{
+    width: 80px;
+}
+
+.profile-name p{
+    font-size: 12px;
+}
+
+.name{
+    font-weight: bold;
+}
+
+.profile-prm{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+
+.buttons{
+    display: flex;
+    gap: 20px;
+    margin-left: auto;
+}
+
+.fancy{
+    position: relative;
+    padding: 12px 18px;
+    border: 2px solid white;
+    background-color: darkseagreen;
+    color: black;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.fancy::after{
+    position: absolute;
+    content: "";
+    width: 20px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.4);
+    bottom: -70px;
+    left: -50px;
+    transform: rotateZ(137deg);
+    transition: all 0.5s;
+
+}
+
+
+.fancy:hover::after{
+    bottom: 120%;
+    left: 120%;
+}
+
+@media screen and (max-width:900px) {
+    .dashboard{
+        grid-template-columns: auto;
+    }
+    .menu{
+        display: none;
+    }
+
+    .profile-info{
+        display: none;
+    }
+    
 }
 
 /* Hacker Dashboard Styles End

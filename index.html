@@ -22,10 +22,17 @@
         </audio>
         <button aria-label="Play Music" data-on="false" id="audio-player">
             <div class="pause">
-                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 -960 960 960" width="32px" fill="#000000"><path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 -960 960 960" width="32px"
+                    fill="#000000">
+                    <path d="M320-200v-560l440 280-440 280Zm80-280Zm0 134 210-134-210-134v268Z" />
+                </svg>
             </div>
             <div style="display: none;" class="play">
-                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M520-200v-560h240v560H520Zm-320 0v-560h240v560H200Zm400-80h80v-400h-80v400Zm-320 0h80v-400h-80v400Zm0-400v400-400Zm320 0v400-400Z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                    fill="#000000">
+                    <path
+                        d="M520-200v-560h240v560H520Zm-320 0v-560h240v560H200Zm400-80h80v-400h-80v400Zm-320 0h80v-400h-80v400Zm0-400v400-400Zm320 0v400-400Z" />
+                </svg>
             </div>
         </button>
     </div>
@@ -55,45 +62,83 @@
                 <img src="images/view-dashboard.svg" width="40px" alt="DashBoard Icon">
                 <h1>DashBoard</h1>
             </div>
-            
+
             <ul class="menus">
                 <li>
                     <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="li-item">
-                        <img src="images/language_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="A circle icon with wires in it. representing network">
+                        <img src="images/language_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                            alt="A circle icon with wires in it. representing network">
                         <p>Network</p>
                     </a>
                 </li>
                 <li>
                     <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="li-item">
-                        <img src="images/bug_report_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="A circle icon with wires in it. representing network">
+                        <img src="images/bug_report_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                            alt="A circle icon with wires in it. representing network">
                         <p>Bugs</p>
                     </a>
                 </li>
                 <li>
                     <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="li-item">
-                        <img src="images/terminal_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="A circle icon with wires in it. representing network">
+                        <img src="images/terminal_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                            alt="A circle icon with wires in it. representing network">
                         <p>Terminal</p>
                     </a>
                 </li>
                 <li>
                     <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="li-item">
-                        <img src="images/skull_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="A circle icon with wires in it. representing network">
+                        <img src="images/skull_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                            alt="A circle icon with wires in it. representing network">
                         <p>Malware</p>
-                    </a> 
+                    </a>
                 </li>
             </ul>
         </div>
-        <!-- <div class="main">
+        <div class="main">
             <header>
-                <div class="search">
-                    <input type="text" name="search" id="search">
+                <div class="search-con-prim">
+                    <div class="search">
+                        <label for="search" aria-label="search"><img
+                                src="images/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                                alt="search icon"></label>
+                        <input type="text" id="search">
+                    </div>
+                    <div class="profile">
+                        <button aria-label="notifications">
+                            <img src="images/notifications_active_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+                                alt="notification icon">
+                        </button>
+                        <button aria-label="profile">
+                            <img src="images/hacker.jpg" width="50" alt="search icon">
+                        </button>
+                        <div class="name"></div>
+                    </div>
                 </div>
 
-                <div class="nofication">
-                    
+                <div class="profile-prm">
+                    <div class="profile-info">
+                        <button aria-label="profile">
+                            <img src="images/hacker.jpg" width="50" alt="search icon">
+                        </button>
+                        <div class="profile-name">
+                            <p>Ready?</p>
+                            <div class="name"></div>
+                        </div>
+                    </div>
+                    <div class="buttons">
+                        <button class="fancy">
+                            New
+                        </button>
+                        <button class="fancy">
+                            Upload
+                        </button>
+                        <button class="fancy">
+                            Save
+                        </button>
+                    </div>
                 </div>
             </header>
-        </div> -->
+        </div>
     </div>
 </body>
 
