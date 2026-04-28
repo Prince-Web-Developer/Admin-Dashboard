@@ -7,10 +7,15 @@ const dashBoard = document.querySelector(".dashboard")
 
 const name = localStorage.getItem("name") 
 
+
+
+
 if (name){
     changeDisplay(loginPage,dashBoard,"none","grid")
     displayName(name)
 }
+
+
 
 
 form.addEventListener("submit",(e) => {
@@ -63,6 +68,8 @@ function displayName(name){
         e.innerText = name
     })
 }
+
+
 
 
 // dashBoard logic end

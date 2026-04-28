@@ -12,6 +12,8 @@ body{
     background-color: black;
     min-height: 100vh;
     color: white;
+    overflow-x: hidden;
+    font-size: clamp(1rem,0.5rem + 0.8vw,2rem);
 }
 
 /* Login Form Styles */
@@ -136,7 +138,6 @@ form{
 .dashboard{
     display: grid;
     overflow: hidden;
-    background-color: maroon;
     width: 100vw;
     min-height: 100vh;
     grid-template-columns: min-content auto;
@@ -153,8 +154,7 @@ form{
     flex-direction: column;
     background-color: black;
     gap: 40px;
-    border-right: 3px solid white;
-    box-shadow: rgba(255, 255, 255, 0.4) 0px 10px 50px;
+    border-right: 1px solid white;
 }
 
 .menus{
@@ -191,19 +191,21 @@ a{
 .main{
     display: grid;
     grid-template-rows: min-content 1fr;
+    background-color: #151515;
 }
 
 
 header{
-    background-color: black;
-    padding: 20px 0px;
+    background-color: rgb(0, 0, 0);
+    padding: 20px 10px;
     font-size: clamp(1rem,0.7rem + 0.5vw,2rem);
+    border-bottom: 0.8px solid #eee;
     
 }
 
 .search-con-prim{
     padding: 0px 10px 20px 30px;
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
@@ -286,20 +288,120 @@ header button:hover{
     position: absolute;
     content: "";
     width: 20px;
-    height: 200px;
+    height: 220px;
     background-color: rgba(255, 255, 255, 0.4);
-    bottom: -70px;
+    bottom: -55px;
     left: -50px;
-    transform: rotateZ(137deg);
+    transform: rotateZ(135deg);
     transition: all 0.5s;
 
 }
 
 
 .fancy:hover::after{
-    bottom: 120%;
+    bottom: 85%;
+    transform: rotateZ(150deg);
     left: 120%;
 }
+
+main{
+    display: grid;
+    padding: 0px 20px;
+    grid-template-columns: 1fr min-content;
+}
+
+
+.projects{
+    padding: 20px 0px;
+    max-height: fit-content;
+}
+
+.main-heading{
+    font-weight: 600;
+    text-wrap-mode: nowrap;
+    margin-bottom: 10px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,30%));
+    gap: 20px;
+}
+
+.card{
+    width: 100%;
+    padding: 25px 20px;
+    background-color: black;
+    border-left: 5px solid white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 15px 15px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.icons{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.text-content p{
+    font-weight: bold;
+}
+
+.text-content p:last-of-type{
+    color: gray;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+.side{
+    padding: 20px 0px;
+    font-weight: normal;
+    background-color: black;
+}
+
+.ann-cont{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background-color: #151515;
+}
+
+.announcements{
+    padding: 20px;
+    padding-top: 0px;
+}
+
+.p{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 20px;
+}
+
+.p p:first-of-type{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+.p p:last-of-type{
+    color: gray;
+}
+
+.trending{
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+
+.hacker{
+    width: 80px;
+}
+
 
 @media screen and (max-width:900px) {
     .dashboard{
@@ -310,6 +412,9 @@ header button:hover{
     }
 
     .profile-info{
+        display: none;
+    }
+    .side{
         display: none;
     }
     
