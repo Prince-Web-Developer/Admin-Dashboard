@@ -342,6 +342,7 @@ main{
 
 .icons{
     display: flex;
+    gap: 10px;
     justify-content: flex-end;
 }
 
